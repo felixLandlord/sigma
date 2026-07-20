@@ -1,0 +1,52 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="420" fill="#FFFEF0"/>
+
+  <!-- faint grid -->
+  <g opacity="0.1">
+    <path d="M0 10H1280V11H0Z" fill="#95BAFF"/>
+    <path d="M0 60H1280V61H0Z" fill="#95BAFF"/>
+    <path d="M0 110H1280V111H0Z" fill="#95BAFF"/>
+    <path d="M0 160H1280V161H0Z" fill="#95BAFF"/>
+    <path d="M0 210H1280V211H0Z" fill="#95BAFF"/>
+    <path d="M0 260H1280V261H0Z" fill="#95BAFF"/>
+    <path d="M0 310H1280V311H0Z" fill="#95BAFF"/>
+    <path d="M0 360H1280V361H0Z" fill="#95BAFF"/>
+    <path d="M0 410H1280V411H0Z" fill="#95BAFF"/>
+    <path d="M10 0H11V420H10Z" fill="#95BAFF"/>
+    <path d="M60 0H61V420H60Z" fill="#95BAFF"/>
+    <path d="M110 0H111V420H110Z" fill="#95BAFF"/>
+    <path d="M160 0H161V420H160Z" fill="#95BAFF"/>
+    <path d="M210 0H211V420H210Z" fill="#95BAFF"/>
+    <path d="M260 0H261V420H260Z" fill="#95BAFF"/>
+    <path d="M310 0H311V420H310Z" fill="#95BAFF"/>
+    <path d="M360 0H361V420H360Z" fill="#95BAFF"/>
+    <path d="M410 0H411V420H410Z" fill="#95BAFF"/>
+    <path d="M460 0H461V420H460Z" fill="#95BAFF"/>
+    <path d="M510 0H511V420H510Z" fill="#95BAFF"/>
+    <path d="M560 0H561V420H560Z" fill="#95BAFF"/>
+    <path d="M610 0H611V420H610Z" fill="#95BAFF"/>
+    <path d="M660 0H661V420H660Z" fill="#95BAFF"/>
+    <path d="M710 0H711V420H710Z" fill="#95BAFF"/>
+    <path d="M760 0H761V420H760Z" fill="#95BAFF"/>
+    <path d="M810 0H811V420H810Z" fill="#95BAFF"/>
+    <path d="M860 0H861V420H860Z" fill="#95BAFF"/>
+    <path d="M910 0H911V420H910Z" fill="#95BAFF"/>
+    <path d="M960 0H961V420H960Z" fill="#95BAFF"/>
+    <path d="M1010 0H1011V420H1010Z" fill="#95BAFF"/>
+    <path d="M1060 0H1061V420H1060Z" fill="#95BAFF"/>
+    <path d="M1110 0H1111V420H1110Z" fill="#95BAFF"/>
+    <path d="M1160 0H1161V420H1160Z" fill="#95BAFF"/>
+    <path d="M1210 0H1211V420H1210Z" fill="#95BAFF"/>
+    <path d="M1260 0H1261V420H1260Z" fill="#95BAFF"/>
+  </g>
+
+  <!-- taglines -->
+  <text x="160" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#111111">minimal coding agent</text>
+  <text x="160" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#111111">fully modular</text>
+
+  <!-- subtle accent underline -->
+  <rect x="160" y="296" width="130" height="4" fill="#95BAFF" opacity="0.55"/>
+
+  <!-- sigma glyph (capital sigma, drawn) -->
+  <path d="M980 130 H1130 V152 H1018 L1078 210 L1018 268 H1130 V290 H980 V270 L1046 210 L980 150 Z" fill="#111111"/>
+</svg>

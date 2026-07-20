@@ -1,0 +1,68 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sigma"
+version = "0.2.0"
+description = "A minimalist coding-agent harness."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [
+    { name = "felixLandlord", email = "felix.landlord.nunoo@gmail.com" }
+]
+dependencies = [
+    "anyio>=4.14.2",
+    "httpx[socks]>=0.28.1",
+    "pydantic>=2.13.4",
+    "pygments>=2.20.0",
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+    "typer>=0.27.0",
+]
+
+[project.urls]
+Repository = "https://github.com/felixLandlord/sigma"
+Issues = "https://github.com/felixLandlord/sigma/issues"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.22",      # Astral's linter + formatter
+    "ty>=0.0.60",         # Astral's type checker (update version as needed)
+    "pytest>=9.1.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sigma_ai", "src/sigma_agent", "src/sigma_coding"]
+
+[project.scripts]
+sigma = "sigma_coding.cli:app"
+
+[tool.ty.environment]
+python-version = "3.12"
+extra-paths = []
+
+[tool.ty.rules]
+division-by-zero = "warn"
+ 
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+src = ["src", "tests"]
+ 
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+ignore = [
+    "W293", # Blank line contains whitespace
+    "W292", # No newline at end of file
+    ]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
